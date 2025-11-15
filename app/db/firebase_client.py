@@ -46,7 +46,7 @@
 # # # Automatically initialize on import
 # # initialize_firebase()
 
-# ======================================Render file===============================
+# ======================================Vercel file===============================
 import os
 import json
 import firebase_admin

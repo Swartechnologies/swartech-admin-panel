@@ -10,3 +10,5 @@ wheels/
 .venv
 
 firebase_config.json
+
+.history
